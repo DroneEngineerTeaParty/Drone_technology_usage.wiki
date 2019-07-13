@@ -16,7 +16,7 @@
 |---|---|---|---|
 |Flight Controller|Holybro Kakute F7 Flight Controller +Tekko32 35A 4 In 1 Blheli 32 3-6S Brushless ESC for RC Drone|[banggood](https://www.banggood.com/Holybro-Kakute-F7-Flight-Controller-Tekko32-35A-4-In-1-Blheli-32-3-6S-Brushless-ESC-for-RC-Drone-p-1317595.html)||
 |ESC|同上|同上||
-|GPS|GPS モジュール HMC5883 コンパス付き GPS Glonass Beidouサポート|[amazon](https://amzn.to/2YzgUbR)||
+|GPS|GPS モジュール HMC5883 コンパス付き GPS Glonass Beidouサポート|[amazon](https://amzn.to/2YzgUbR) [bangood](https://banggood.app.link/uT14OGAkhY)||
 |Telemetry|マイクロチップ　Ｂｌｕｅｔｏｏｔｈモジュール　ＲＮ４２－Ｉ／ＲＭ|[秋月電子](http://akizukidenshi.com/catalog/g/gM-07612/)|Bluetooth接続|
 |Frame|Nano 130H 130mm Wheelbase 2.5mm Arm FPV Racing Drone Frame Kit 32g|[banggood](https://www.banggood.com/Nano-130H-130mm-Wheelbase-2_5mm-Arm-FPV-Racing-Drone-Frame-Kit-32g-p-1211676.html)|ちょっと重めなので軽いの探したい|
 |Reciever|R2000SBM|[Futaba](https://www.rc.futaba.co.jp/reciever/index.html?fbclid=IwAR0kxWHHpnHPpWxM6rfvQJqbeB05VAEa7t73XGB19DDeeFqKlyN-VjiRP4o)|Futaba純正で最近出た小型のもの|
@@ -28,4 +28,3 @@
 ## 参考リンク
 * [Autopilot Hardware Options](http://ardupilot.org/copter/docs/common-autopilots.html) :ArduPilotがサポートするFC
 * [Flight Controller (Autopilot) Hardware](https://docs.px4.io/en/flight_controller/) :PX4がサポートするFC
-
